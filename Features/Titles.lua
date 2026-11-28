@@ -12,7 +12,7 @@ local logFormats = {
 local inWorld = false
 local activeSpecID
 local assignmentPending = false
-local keyListener
+local inputListener
 local queuedTitleID
 local applyingTitle = false
 local pendingManualTitle
@@ -128,15 +128,15 @@ local function ResolvePendingTitle()
 end
 
 local function SuspendInputQueue()
-    if keyListener then
-        keyListener:Hide()
+    if inputListener then
+        inputListener:Hide()
     end
     if not assignmentPending then
         queuedTitleID = nil
     end
 end
 
-local function OnTitleKeyDown()
+local function OnTitleInput()
     local titleID, titleName = ResolvePendingTitle()
     if not titleID then
         SuspendInputQueue()
@@ -182,16 +182,19 @@ local function RefreshInputQueue()
         SuspendInputQueue()
         return
     end
-    if not keyListener then
-        keyListener = CreateFrame("Frame", nil, UIParent)
-        keyListener:SetAllPoints(UIParent)
-        keyListener:SetFrameStrata("TOOLTIP")
-        keyListener:SetFrameLevel(UIParent:GetFrameLevel() + 1000)
-        keyListener:EnableKeyboard(true)
-        keyListener:SetPropagateKeyboardInput(true)
-        keyListener:SetScript("OnKeyDown", OnTitleKeyDown)
+    if not inputListener then
+        inputListener = CreateFrame("Frame", nil, UIParent)
+        inputListener:SetAllPoints(UIParent)
+        inputListener:SetFrameStrata("TOOLTIP")
+        inputListener:SetFrameLevel(UIParent:GetFrameLevel() + 1000)
+        inputListener:EnableKeyboard(true)
+        inputListener:SetPropagateKeyboardInput(true)
+        inputListener:SetPropagateMouseClicks(true)
+        inputListener:SetMouseClickEnabled(true)
+        inputListener:SetScript("OnKeyDown", OnTitleInput)
+        inputListener:SetScript("OnMouseDown", OnTitleInput)
     end
-    keyListener:Show()
+    inputListener:Show()
     if queuedTitleID ~= titleID then
         queuedTitleID = titleID
         LogTitleChange("queued", titleName)

@@ -23,7 +23,7 @@ Type `/fluff` and select **Pets**.
 Type `/fluff` and select **Titles**.
 
 - Assign an earned title to each specialization on each character. The searchable picker shows 15 titles per page and clears the search after selection.
-- Logging in, switching specializations, or editing the active assignment queues the title. It applies on your next keypress outside combat.
+- Logging in, switching specializations, or editing the active assignment queues the title. Outside combat, it applies on your next keypress or mouse click.
 - **No-Op** is the default and keeps your current title. Select **No Title** to hide your title for a specialization. **Clear assignment** resets the specialization to **No-Op**.
 - Turn on the account-wide **Sync manual title changes** option to save title choices you make in the character window to your active specialization. Removing your title saves **No Title**.
 - **Chat logs** are account-wide and off by default. Turn them on to log when title changes are queued or executed. Enable **When synced** to log when a manual title choice updates the saved assignment.
@@ -51,7 +51,7 @@ Digite `/fluff` e selecione **Mascotes**.
 Digite `/fluff` e selecione **Títulos**.
 
 - Atribui um título conquistado a cada especialização de cada personagem. A lista exibe 15 títulos por página e limpa o campo de busca após a seleção.
-- Ao entrar no jogo, trocar de especialização ou alterar a atribuição ativa, o título fica pendente. Ele é aplicado quando você pressiona a próxima tecla fora de combate.
+- Ao entrar no jogo, trocar de especialização ou alterar a atribuição ativa, o título fica pendente. Fora de combate, basta pressionar uma tecla ou clicar para aplicar o título.
 - **Manter título atual** é a opção padrão. Selecione **Sem título** para ocultar seu título naquela especialização. **Limpar atribuição** volta à opção padrão.
 - Ative **Sincronizar alterações manuais de título** para salvar os títulos que você escolher na janela do personagem na especialização ativa. A opção vale para toda a conta. Ao remover o título, o addon salva **Sem título**.
 - **Mensagens no chat** vêm desativadas e a configuração vale para toda a conta. Ative essa opção para receber mensagens quando alterações de título entrarem na fila ou forem executadas. Marque **Ao sincronizar** para receber uma mensagem quando uma escolha manual atualizar o título salvo.
