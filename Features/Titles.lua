@@ -190,9 +190,13 @@ local function RefreshInputQueue()
         inputListener:EnableKeyboard(true)
         inputListener:SetPropagateKeyboardInput(true)
         inputListener:SetPropagateMouseClicks(true)
+        inputListener:SetPropagateMouseMotion(true)
         inputListener:SetMouseClickEnabled(true)
+        inputListener:EnableMouseWheel(true)
         inputListener:SetScript("OnKeyDown", OnTitleInput)
         inputListener:SetScript("OnMouseDown", OnTitleInput)
+        inputListener:SetScript("OnMouseUp", OnTitleInput)
+        inputListener:SetScript("OnMouseWheel", OnTitleInput)
     end
     inputListener:Show()
     if queuedTitleID ~= titleID then
