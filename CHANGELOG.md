@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0
+
+- apply queued titles on mouse clicks (#27)
+- apply queued titles on mouse release and scroll (#28)
+
 ## 1.4.0
 
 - Pet and title chat-log settings and **Sync manual title changes** now apply account-wide. The first character you load after updating supplies the starting preferences.
