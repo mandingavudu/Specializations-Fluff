@@ -1,4 +1,4 @@
-## Interface: 120105, 120107
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107
 ## Title: Specializations Fluff
 ## Notes: A World of Warcraft Retail addon for per-specialization cosmetics.
 ## Version: @project-version@
