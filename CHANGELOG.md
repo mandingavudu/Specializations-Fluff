@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1
+
+- update Retail interface versions (#32)
+
 ## 1.5.0
 
 - apply queued titles on mouse clicks (#27)
